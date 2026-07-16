@@ -1,0 +1,109 @@
+body {
+    background-color: black;
+}
+
+.container1{
+    text-align: center;
+    float: right;
+    color: white;
+    margin: 50px;
+    padding: 20 px;
+    border-radius: 10 px;
+    border: 5px solid rgb(237, 231, 231);
+    width: 35%;
+    height: 15%;
+}
+
+.container2{
+    text-align: center;
+    float: left;
+    color: white;
+    margin: 50px;
+    padding: 20 px;
+    border-radius: 10 px;
+    border: 5px solid rgb(237, 231, 231);
+    width: 35%;
+    height: 15%;
+}
+
+.container3{
+    text-align: center;
+    float: right;
+    color: white;
+    margin: 50px;
+    padding: 20 px;
+    border-radius: 10 px;
+    border: 5px solid rgb(237, 231, 231);
+    width: 35%;
+    height: 15%;
+}
+
+
+.container4{
+    text-align: center;
+    float: left;
+    color: white;
+    margin: 50px;
+    padding: 20 px;
+    border-radius: 10 px;
+    border: 5px solid rgb(237, 231, 231);
+    width: 35%;
+    height: 15%;
+}
+
+#first{
+    /* font-family: 'Franklin Gothic Medium', 'Aerial Narrow' Arial, sans-serif;
+    color: red;
+    text-transform: capitalize; */
+
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 10 px;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.6;
+    letter-spacing: 1 px;
+    word-spacing: 2 px;
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+
+}
+
+#second{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 10 px;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.6;
+    letter-spacing: 1 px;
+    word-spacing: 2 px;
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+}
+
+#third{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 10 px;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.6;
+    letter-spacing: 1 px;
+    word-spacing: 2 px;
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+}
+
+#forth{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 10 px;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.6;
+    letter-spacing: 1 px;
+    word-spacing: 2 px;
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+}
