@@ -1,0 +1,496 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f9ff;
+    color:#333;
+}
+
+
+/* NAVBAR */
+
+header{
+    background:linear-gradient(90deg,#6c5ce7,#0984e3);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    padding:18px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+
+nav ul li{
+    margin-left:25px;
+}
+
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+nav ul li a:hover{
+    color:#ffeaa7;
+}
+
+
+#menuBtn{
+    display:none;
+    color:white;
+    background:none;
+    border:none;
+    font-size:28px;
+}
+
+
+
+/* HERO */
+
+.hero{
+
+height:90vh;
+
+background:
+
+linear-gradient(
+135deg,
+rgba(108,92,231,0.9),
+rgba(9,132,227,0.85),
+rgba(253,121,168,0.8)
+),
+
+url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3");
+
+
+background-size:cover;
+
+background-position:center;
+
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+color:white;
+
+}
+
+
+
+.hero h1{
+
+font-size:55px;
+
+margin-bottom:20px;
+
+}
+
+
+.hero p{
+
+font-size:20px;
+
+max-width:700px;
+
+margin:auto;
+
+margin-bottom:30px;
+
+}
+
+
+
+.btn{
+
+background:#ffeaa7;
+
+color:#6c5ce7;
+
+padding:15px 35px;
+
+border-radius:30px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+
+
+.btn:hover{
+
+background:white;
+
+}
+
+
+
+
+
+/* COMMON SECTION */
+
+
+section{
+
+padding:70px 10%;
+
+text-align:center;
+
+}
+
+
+section h2{
+
+font-size:38px;
+
+color:#6c5ce7;
+
+margin-bottom:25px;
+
+}
+
+
+
+
+/* ABOUT */
+
+
+.about{
+
+background:#ffffff;
+
+}
+
+
+.about p{
+
+max-width:800px;
+
+margin:auto;
+
+font-size:18px;
+
+line-height:1.8;
+
+}
+
+
+
+
+/* COURSES */
+
+
+.courses{
+
+background:#f1f2ff;
+
+}
+
+
+
+.course-container{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+}
+
+
+
+.course-card{
+
+width:300px;
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+transition:.3s;
+
+}
+
+
+
+.course-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+
+
+
+.course-card:nth-child(1){
+
+border-top:6px solid #0984e3;
+
+}
+
+
+.course-card:nth-child(2){
+
+border-top:6px solid #6c5ce7;
+
+}
+
+
+.course-card:nth-child(3){
+
+border-top:6px solid #fd79a8;
+
+}
+
+
+
+.course-card h3{
+
+font-size:26px;
+
+margin-bottom:15px;
+
+color:#0984e3;
+
+}
+
+
+
+.course-card button{
+
+margin-top:15px;
+
+background:#6c5ce7;
+
+color:white;
+
+border:none;
+
+padding:12px 25px;
+
+border-radius:25px;
+
+cursor:pointer;
+
+}
+
+
+
+.course-card button:hover{
+
+background:#0984e3;
+
+}
+
+
+
+
+/* VIDEO */
+
+
+.video{
+
+background:white;
+
+}
+
+
+.video iframe{
+
+width:75%;
+
+height:450px;
+
+border-radius:20px;
+
+border:5px solid #f1f2ff;
+
+}
+
+
+
+
+/* CONTACT */
+
+
+.contact{
+
+background:#f1f2ff;
+
+}
+
+
+form{
+
+max-width:500px;
+
+margin:auto;
+
+}
+
+
+input,
+textarea{
+
+width:100%;
+
+padding:15px;
+
+margin:10px;
+
+border-radius:10px;
+
+border:1px solid #ddd;
+
+}
+
+
+
+textarea{
+
+height:120px;
+
+}
+
+
+
+form button{
+
+background:#fd79a8;
+
+color:white;
+
+border:none;
+
+padding:15px 35px;
+
+border-radius:25px;
+
+cursor:pointer;
+
+}
+
+
+
+
+/* FOOTER */
+
+
+footer{
+
+background:linear-gradient(90deg,#6c5ce7,#0984e3);
+
+color:white;
+
+text-align:center;
+
+padding:35px;
+
+}
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:768px){
+
+
+nav ul{
+
+display:none;
+
+flex-direction:column;
+
+background:#6c5ce7;
+
+position:absolute;
+
+right:0;
+
+top:70px;
+
+width:220px;
+
+padding:20px;
+
+}
+
+
+
+nav ul.active{
+
+display:flex;
+
+}
+
+
+#menuBtn{
+
+display:block;
+
+}
+
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+
+
+.video iframe{
+
+width:100%;
+
+height:250px;
+
+}
+
+
+}
